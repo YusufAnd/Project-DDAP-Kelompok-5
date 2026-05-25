@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BudgetIn - Beranda</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <a class="sidebar-logo">
+      <img src="logo.png" alt="logo" class="sidebar-logo-img">
+    </a>
+
+    <nav class="sidebar-nav">
+
+      <a href="Beranda.html" class="nav-item active">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="7" height="7" rx="1.5" stroke-width="1.8"/>
+          <rect x="14" y="3" width="7" height="7" rx="1.5" stroke-width="1.8"/>
+          <rect x="3" y="14" width="7" height="7" rx="1.5" stroke-width="1.8"/>
+          <rect x="14" y="14" width="7" height="7" rx="1.5" stroke-width="1.8"/>
+        </svg>
+        Beranda
+      </a>
+
+      <a href="Transaksi.html" class="nav-item">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <rect x="2" y="5" width="20" height="14" rx="2" stroke-width="1.8"/>
+          <path d="M2 10h20" stroke-width="1.8"/>
+        </svg>
+        Catat Transaksi
+      </a>
+
+      <a href="JatahKeuangan.html" class="nav-item">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="18" height="18" rx="2" stroke-width="1.8"/>
+          <path d="M3 9h18M9 21V9" stroke-width="1.8"/>
+        </svg>
+        Jatah Keuangan
+      </a>
+
+      <a href="Riwayat.html" class="nav-item">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9" stroke-width="1.8"/>
+          <path d="M12 7v5l3 3" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        Riwayat
+      </a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="savings-card">
+        <div class="label">Savings Goal</div>
+
+        <div class="savings-progress">
+          <div class="savings-bar" data-pct="75"></div>
+        </div>
+
+        <div class="pct">75% Achieved</div>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <div class="topbar">
+      <div class="search-box">
+        <input type="text" placeholder="Cari transaksi...">
+      </div>
+    </div>
+
+    <div class="page-content">
+
+      <h1 class="page-title">Dashboard</h1>
+      <p class="page-subtitle">Ringkasan keuangan bulan ini</p>
+
+      <div class="stat-grid">
+
+        <div class="stat-card">
+          <div class="stat-label">Pemasukan</div>
+          <div class="stat-value income">Rp 4.500.000</div>
+          <div class="stat-meta positive">+12% dari bulan lalu</div>
+          <div class="stat-bar income-bar"></div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-label">Pengeluaran</div>
+          <div class="stat-value expense">Rp 2.850.000</div>
+          <div class="stat-meta">55% dari pemasukan</div>
+          <div class="stat-bar expense-bar"></div>
+        </div>
+
+        <div class="stat-card highlight">
+          <div class="stat-label">Saldo</div>
+          <div class="stat-value">Rp 1.650.000</div>
+          <div class="stat-meta">Tersisa bulan ini</div>
+        </div>
+
+      </div>
+
+      <div class="section-grid">
+
+        <div class="card">
+
+          <div class="card-header">
+            <div class="card-title">Statistik Pengeluaran</div>
+          </div>
+
+          <div class="chart-wrap">
+
+            <div class="donut-wrap">
+              <canvas id="donutChart" width="180" height="180"></canvas>
+
+              <div class="donut-center">
+                <div class="label">Total</div>
+                <div class="value">2.8JT</div>
+              </div>
+            </div>
+
+            <div class="chart-legend">
+
+              <div class="legend-item">
+                <div class="legend-dot" style="background:#1a2a6c"></div>
+                <div class="name">Makanan</div>
+                <div class="pct">71%</div>
+              </div>
+
+              <div class="legend-item">
+                <div class="legend-dot" style="background:#3d5af1"></div>
+                <div class="name">Transport</div>
+                <div class="pct">26%</div>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="bar-chart">
+            <canvas id="barChart" width="600" height="130"></canvas>
+          </div>
+
+        </div>
+
+        <div class="card">
+
+          <div class="card-header">
+            <div class="card-title">Aktivitas Terbaru</div>
+          </div>
+
+          <div class="activity-list">
+
+            <div class="activity-item">
+              <div class="activity-info">
+                <div class="name">Makan Siang</div>
+                <div class="meta">Hari ini</div>
+              </div>
+
+              <div class="activity-right">
+                <div class="activity-amount expense">-Rp 25.000</div>
+              </div>
+            </div>
+
+            <div class="activity-item">
+              <div class="activity-info">
+                <div class="name">Gaji Freelance</div>
+                <div class="meta">Kemarin</div>
+              </div>
+
+              <div class="activity-right">
+                <div class="activity-amount income">+Rp 1.500.000</div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+</div>
+
+<script src="index.js"></script>
+
+</body>
+</html>

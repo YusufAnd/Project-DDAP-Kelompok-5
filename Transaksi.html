@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catat Transaksi - BudgetIn</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <a class="sidebar-logo">
+      <img src="logo.png" alt="logo" class="sidebar-logo-img">
+    </a>
+
+    <nav class="sidebar-nav">
+
+      <a href="Beranda.html" class="nav-item active">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="7" height="7" rx="1.5" stroke-width="1.8"/>
+          <rect x="14" y="3" width="7" height="7" rx="1.5" stroke-width="1.8"/>
+          <rect x="3" y="14" width="7" height="7" rx="1.5" stroke-width="1.8"/>
+          <rect x="14" y="14" width="7" height="7" rx="1.5" stroke-width="1.8"/>
+        </svg>
+        Beranda
+      </a>
+
+      <a href="Transaksi.html" class="nav-item">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <rect x="2" y="5" width="20" height="14" rx="2" stroke-width="1.8"/>
+          <path d="M2 10h20" stroke-width="1.8"/>
+        </svg>
+        Catat Transaksi
+      </a>
+
+      <a href="JatahKeuangan.html" class="nav-item">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="18" height="18" rx="2" stroke-width="1.8"/>
+          <path d="M3 9h18M9 21V9" stroke-width="1.8"/>
+        </svg>
+        Jatah Keuangan
+      </a>
+
+      <a href="Riwayat.html" class="nav-item">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9" stroke-width="1.8"/>
+          <path d="M12 7v5l3 3" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        Riwayat
+      </a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="savings-card">
+        <div class="label">Savings Goal</div>
+
+        <div class="savings-progress">
+          <div class="savings-bar" data-pct="75"></div>
+        </div>
+
+        <div class="pct">75% Achieved</div>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <div class="topbar">
+      <div class="search-box">
+        <input type="text" placeholder="Cari transaksi...">
+      </div>
+    </div>
+
+    <div class="page-content">
+
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Catat Transaksi</h1>
+          <p class="page-subtitle">
+            Tambahkan pemasukan dan pengeluaran harianmu
+          </p>
+        </div>
+      </div>
+
+      <div class="form-layout">
+
+        <!-- FORM -->
+        <div class="form-card">
+
+          <div class="tab-switcher">
+            <button class="tab-btn active">Pengeluaran</button>
+            <button class="tab-btn">Pemasukan</button>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Jumlah</label>
+
+            <div class="amount-input-wrap">
+              <span class="amount-prefix">Rp</span>
+              <input type="text" placeholder="0">
+            </div>
+          </div>
+
+          <div class="form-row">
+
+            <div class="form-group">
+              <label class="form-label">Kategori</label>
+
+              <div class="select-wrap">
+                <select>
+                  <option>Makanan</option>
+                  <option>Transportasi</option>
+                  <option>Belanja</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Tanggal</label>
+
+              <div class="date-input-wrap">
+                <input type="date">
+              </div>
+            </div>
+
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Catatan</label>
+
+            <textarea class="form-control"
+              placeholder="Tambahkan catatan transaksi..."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn-primary">
+              Simpan Transaksi
+            </button>
+
+            <button class="btn-secondary">
+              Batal
+            </button>
+          </div>
+
+        </div>
+
+        <!-- SIDEBAR -->
+        <div class="recent-sidebar">
+
+          <div class="card-header">
+            <h3 class="card-title">Transaksi Terbaru</h3>
+          </div>
+
+          <div class="recent-item">
+            <div class="recent-icon">🍔</div>
+
+            <div class="recent-info">
+              <div class="name">Makan Siang</div>
+              <div class="cat">Makanan</div>
+            </div>
+
+            <div class="recent-amount expense">
+              -Rp 25.000
+            </div>
+          </div>
+
+          <div class="recent-item">
+            <div class="recent-icon">🛵</div>
+
+            <div class="recent-info">
+              <div class="name">Transport</div>
+              <div class="cat">Transportasi</div>
+            </div>
+
+            <div class="recent-amount expense">
+              -Rp 15.000
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+</div>
+
+<script src="index.js"></script>
+
+</body>
+</html>
